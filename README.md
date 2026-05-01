@@ -267,6 +267,7 @@ Typical outputs:
 
 ## Notes
 
+- Utilize MotionPaches model from `https://github.com/line/MotionPatches.git`
 - Use the same Python environment for training and plotting.
 - If paths in `training_config.json` are relative, run commands from repo root.
 - If your data layout changes, verify `segment_root`, `annotation_path`, and windowing parameters in `training_config.json`.
